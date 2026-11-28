@@ -126,11 +126,6 @@ a.hero img{transition:transform .35s ease,opacity .35s}a.hero:hover img{transfor
 .about p{margin:0 0 1em}
 .facts .lect img{width:132px;height:132px;border-radius:50%;object-fit:cover;cursor:zoom-in;margin-bottom:6px}
 .facts .idp img{width:170px;aspect-ratio:4/5;object-fit:cover;cursor:zoom-in;margin-bottom:6px}
-.about p.more{font-family:var(--sans);font-size:14px;margin:6px 0 0}.about p.more a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--accent)}
-.photos{columns:3 280px;column-gap:16px}.photos figure{break-inside:avoid;margin:0 0 18px}
-.photos img,.photos video{width:100%;display:block;cursor:zoom-in;background:#222}.photos video{cursor:default}
-.photos figure.tall img,.photos figure.tall video{aspect-ratio:3/4;object-fit:cover}
-.photos figcaption{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:6px}
 .facts{font-family:var(--sans);font-size:14px;line-height:1.6;color:var(--ink2);margin:0}
 .facts dt{font-weight:700;color:var(--ink);margin-top:14px}.facts dt:first-child{margin-top:0}.facts dd{margin:2px 0 0}
 footer{font-family:var(--sans);font-size:13px;color:var(--muted);padding:26px 0 56px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -492,9 +487,8 @@ nav .links a.on{color:var(--accent)}
       <p>Away from the desk I’m on a wall, a track or a mountain: competitive bouldering in Montréal, hurdles and pole vault at school, Kilimanjaro in 2023, the Zugspitze before that.</p>
       <div class="outside">
         <figure><img src="assets/kili.jpg" data-full="assets/kili.jpg" alt="Zachary at the summit sign on Uhuru Peak, Kilimanjaro" loading="lazy"><figcaption>Uhuru Peak, Kilimanjaro, 5,895 m · 2023</figcaption></figure>
-        <figure><img src="assets/ferrata.jpg" data-full="assets/ferrata.jpg" alt="Zachary crossing a wire bridge on a via ferrata between two rock faces" loading="lazy"><figcaption>Via ferrata near Kitzbühel, Austrian Alps</figcaption></figure>
+        <figure><img src="assets/holm-mcgill.jpg" data-full="assets/holm-mcgill.jpg" alt="Zachary presenting Holm’s Main Theorem to a class at McGill" loading="lazy"><figcaption>McGill University, November 2026</figcaption></figure>
       </div>
-      <p class="more"><a href="photos/">More photos and video →</a></p>
     </div>
     <dl class="facts">
       <dt class="nob"></dt><dd class="idp"><img src="assets/portrait-id.jpg" data-full="assets/portrait-id.jpg" alt="Portrait of Zachary D. Lewin"></dd>
@@ -578,7 +572,7 @@ document.querySelectorAll('.thumbs:not(.rthumbs) button').forEach(b=>b.addEventL
 }));
 // play CAD videos only while on screen
 const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
-document.querySelectorAll('.obj video,.photos video,.marty video,.payvid video').forEach(v=>io.observe(v));
+document.querySelectorAll('.obj video,.marty video,.payvid video').forEach(v=>io.observe(v));
 
 // SquashIt demo: silent loop in the phone; tap for full screen with sound
 (()=>{const b=document.getElementById('sqp'),v=document.getElementById('sqv');if(!b)return;
